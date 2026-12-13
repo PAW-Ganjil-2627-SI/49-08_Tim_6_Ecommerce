@@ -14,3 +14,4 @@ Route::middleware('log.request')->group(function () {
     Route::post('products/{product}/variants', [ProductVariantController::class, 'store'])->name('variants.store');
     Route::delete('variants/{variant}', [ProductVariantController::class, 'destroy'])->name('variants.destroy');
 });
+Route::get('/api/products', function () {return \App\Models\Product::all();});
