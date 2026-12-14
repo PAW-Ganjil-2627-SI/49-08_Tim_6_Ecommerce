@@ -9,7 +9,7 @@
 <body>
     <nav>
         <a href="{{ route('products.index') }}">Produk</a>
-        <a href="{{ route('brands.index') }}">Merek</a>
+        <!-- <a href="{{ route('brands.index') }}">Merek</a> -->
     </nav>
 
     <main>
