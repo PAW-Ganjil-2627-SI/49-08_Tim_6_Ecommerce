@@ -7,7 +7,7 @@ Route::resource('pelanggan', PelangganController::class);
 Route::get('/', [PelangganController::class, 'index']);
 
 Route::get('/api/customers', function () {
-    return \App\Models\CustomerProfile::all();
+    return \App\Models\CustomerAddress::select('id', 'user_id', 'recipient_name', 'full_address')->get();
 });
 
 // Route middleware dinonaktifkan sementara untuk testing
