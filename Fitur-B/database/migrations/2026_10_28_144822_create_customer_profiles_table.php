@@ -19,5 +19,10 @@ return new class extends Migration
     $table->date('birth_date')->nullable();
     $table->string('avatar')->nullable();
 });
+        }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('customer_profiles');
     }
 };
